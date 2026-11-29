@@ -249,6 +249,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [JPEGmini](https://www.jpegmini.com/)
 - [Kraken.io](https://kraken.io/web-interface)
 - [Optimizilla](https://imagecompressor.com/)
+- [SharkFoto JPEG Compressor](https://sharkfoto.com/free-tools/image/jpeg-compressor/) - Compress JPEG files locally in the browser with adjustable quality.
 - [Squoosh](https://squoosh.app/) :octocat:
 - [Tiny png](https://tinypng.com/)
 
