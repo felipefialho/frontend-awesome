@@ -352,7 +352,6 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Beer Ipsum](http://beeripsum.com/)
 - [Blindtext](https://www.blindtextgenerator.com/lorem-ipsum)
 - [Bluth Ipsum](http://bluthipsum.com/)
-- [Compadre Ipsum](http://compadreipsum.com.br/) <span>&#x1f1e7;&#x1f1f7;</span>
 - [Cupcake Ipsum](http://cupcakeipsum.com/)
 - [Fifty Shades Ipsum](http://www.fiftyshadesgenerator.com/)
 - [Fillerama Ipsum](http://chrisvalleskey.com/fillerama/)
@@ -360,12 +359,10 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Liquor Ipsum](http://liquoripsum.com/)
 - [Lorem Ipsum](https://br.lipsum.com/) <span>&#x1f1e7;&#x1f1f7;</span>
 - [Lorizzle](http://lorizzle.nl/)
-- [Miojo Ipsum](http://miojoipsum.com/)
 - [Mussum Ipsum](https://mussumipsum.com/) <span>&#x1f1e7;&#x1f1f7;</span>
 - [Random Text](http://randomtextgenerator.com/)
 - [Slipsum](http://slipsum.com/)
 - [TV Ipsum](http://tvipsum.com/)
-- [Veggie Ipsum](http://veggieipsum.com/)
 - [Zombie Ipsum](http://www.zombieipsum.com/)
 
 ## Visits Analysis
