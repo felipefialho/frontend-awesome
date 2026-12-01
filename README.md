@@ -247,6 +247,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Compressor.io](https://compressor.io/)
 - [ImageOptim-CLI](https://github.com/JamieMason/ImageOptim-CLI) :octocat:
 - [JPEGmini](https://www.jpegmini.com/)
+- [JsonMind Image Compressor](https://www.jsonmind.com/tools/image-compressor) - Compress JPG, PNG, and WebP files locally in the browser with quality and output-size controls.
 - [Kraken.io](https://kraken.io/web-interface)
 - [Optimizilla](https://imagecompressor.com/)
 - [Squoosh](https://squoosh.app/) :octocat:
