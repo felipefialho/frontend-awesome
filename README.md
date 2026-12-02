@@ -330,6 +330,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 ## SVG
 
 - [Awesome SVG](https://github.com/willianjusten/awesome-svg) :octocat:
+- [MyOnlineImages SVG Hub](https://myonlineimages.top/category/svg/) - Browser-local open-source SVG editors, Potrace bitmap-to-vector tracer, geometric pattern generators, and SVG-to-PNG converters with zero uploads.
 - [Pic2Vector](https://pic2vector.com/) - Convert PNG, JPG and WebP images to SVG in the browser with vtracer compiled to WebAssembly.
 - [PixelTools Image to SVG](https://pixeltools.ai/image-to-svg) - Convert PNG images to adjustable SVG vectors in the browser.
 - [Sinwaver Generate SVG Sine Waves](https://www.sinwaver.com/)
