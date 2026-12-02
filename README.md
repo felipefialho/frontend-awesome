@@ -170,6 +170,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 
 ## Data Generators
 
+- [DataSimula](https://datasimula.com/) - Generate repeatable JSON and CSV fixtures for dashboards and UI tests.
 - [Faker](https://fakerjs.dev/) :octocat:
 - [Generate Data](https://generatedata.com/)
 - [Mockaroo](https://www.mockaroo.com/)
