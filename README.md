@@ -251,6 +251,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Optimizilla](https://imagecompressor.com/)
 - [Squoosh](https://squoosh.app/) :octocat:
 - [Tiny png](https://tinypng.com/)
+- [XGC Image Compressor](https://xgc.ai/tools/image-compressor/) - Free in-browser compression to a target KB limit with optional exact pixel dimensions; exports JPG without login or upload.
 
 ## Names Generators
 
