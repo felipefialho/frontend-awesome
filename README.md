@@ -320,6 +320,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Carbon](https://carbon.now.sh/)
 - [Ray.so](https://ray.so/)
 - [screenshot.rocks](https://screenshot.rocks/)
+- [Skillry Mockup Generator](https://skillry.dev/mockup-generator) - Paste screenshots into iPhone, iPad, MacBook, or browser frames and export 4K PNG, transparent PNG, or 60fps 3D video in the browser.
 
 ## Sprites Generators
 
