@@ -133,6 +133,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 
 ## Cross Device
 
+- [Device Tool Shed Screen Resolution Checker](https://devicetoolshed.com/screen-resolution/) - Read the real viewport dimensions and device pixel ratio on a phone, tablet, or desktop.
 - [Polypane](https://polypane.app/)
 - [Responsinator](https://www.responsinator.com/)
 - [Responsively App](https://responsively.app/) :octocat:
