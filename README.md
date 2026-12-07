@@ -249,6 +249,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [JPEGmini](https://www.jpegmini.com/)
 - [Kraken.io](https://kraken.io/web-interface)
 - [Optimizilla](https://imagecompressor.com/)
+- [Photo Tool Shed Image Compressor](https://phototoolshed.com/image-compressor/) - Compress images in batches to a target size for page assets.
 - [Squoosh](https://squoosh.app/) :octocat:
 - [Tiny png](https://tinypng.com/)
 
