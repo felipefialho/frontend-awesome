@@ -358,6 +358,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Mussum Ipsum](https://mussumipsum.com/) <span>&#x1f1e7;&#x1f1f7;</span>
 - [Random Text](http://randomtextgenerator.com/)
 - [Slipsum](http://slipsum.com/)
+- [Text Tool Shed Lorem Ipsum Generator](https://texttoolshed.com/lorem-ipsum-generator/) - Generate placeholder paragraphs, sentences, words or lists for page mockups.
 - [TV Ipsum](http://tvipsum.com/)
 - [Zombie Ipsum](http://www.zombieipsum.com/)
 
