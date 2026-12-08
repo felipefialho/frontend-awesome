@@ -221,6 +221,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 
 ## Icons
 
+- [Boxicons](https://boxicons.com/) :octocat:
 - [Font Awesome](https://fontawesome.com/) :octocat:
 - [Fontello](https://fontello.com/)
 - [Heroicons](https://heroicons.com/) :octocat:
