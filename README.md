@@ -331,6 +331,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Sinwaver Generate SVG Sine Waves](https://www.sinwaver.com/)
 - [SVG Path Editor](https://yqnn.github.io/svg-path-editor/) :octocat:
 - [SVGOMG](https://jakearchibald.github.io/svgomg/)
+- [SVGParcel](https://svgparcel.com/image-to-svg) - Convert transparent, single-color PNG icons to editable SVG paths, preserving the original canvas and offering SVG code for inline use.
 - [SVGR Playground](https://react-svgr.com/playground/)
 
 ## Testing
