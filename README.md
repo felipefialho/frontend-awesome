@@ -56,6 +56,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Prototypes Generators](#prototypes-generators)
 - [Share Utils](#share-utils)
 - [Sprites Generators](#sprites-generators)
+- [Structured Data](#structured-data)
 - [SVG](#svg)
 - [Testing](#testing)
 - [Text Generators](#text-generators)
@@ -322,6 +323,10 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 
 - [CSS Sprites](https://www.toptal.com/developers/css/sprite-generator)
 - [Sprite Cow](http://www.spritecow.com/)
+
+## Structured Data
+
+- [Digital Scholar Schema Generator](https://digitalscholar.in/schema-generator-tools/) - Generate Schema.org JSON-LD for common page types and copy the snippet into a website.
 
 ## SVG
 
