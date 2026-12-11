@@ -42,6 +42,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Feeds](#feeds)
 - [Font-face Generators](#font-face-generators)
 - [Font-face Viewers](#font-face-viewers)
+- [Form Protection](#form-protection)
 - [Forums & Communities](#forums--communities)
 - [Git](#git)
 - [Icons](#icons)
@@ -205,6 +206,10 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [FontDrop!](https://fontdrop.info/)
 - [FontSee](https://fontsee.com/)
 - [Wakamai Fondue](https://wakamaifondue.com/)
+
+## Form Protection
+
+- [TrustCaptcha](https://www.trustcomponent.com/en/products/captcha) - EU-hosted CAPTCHA for sign-up and contact forms that verifies visitors in the background without clicks or visual puzzles.
 
 ## Forums & Communities
 
