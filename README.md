@@ -314,6 +314,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 
 ## Share Utils
 
+- [AutoHorse](https://autohorse.top/en) - Swiss spec-sheet GitHub profile, repository, and zero-OAuth 2026 annual wrapped SVG card generator plus 13 offline browser developer utilities.
 - [Carbon](https://carbon.now.sh/)
 - [Ray.so](https://ray.so/)
 - [screenshot.rocks](https://screenshot.rocks/)
