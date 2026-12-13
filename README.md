@@ -242,6 +242,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 
 - [Compress png](http://compresspng.com/)
 - [Compressor.io](https://compressor.io/)
+- [DitchPaid](https://ditchpaid.blogspot.com/2026/12/compress-image-to-exact-file-size-kb-in.html) - Compresses an image to an exact target file size in the browser, without uploading it.
 - [ImageOptim-CLI](https://github.com/JamieMason/ImageOptim-CLI) :octocat:
 - [JPEGmini](https://www.jpegmini.com/)
 - [Kraken.io](https://kraken.io/web-interface)
