@@ -332,6 +332,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [SVG Path Editor](https://yqnn.github.io/svg-path-editor/) :octocat:
 - [SVGOMG](https://jakearchibald.github.io/svgomg/)
 - [SVGR Playground](https://react-svgr.com/playground/)
+- [WarpImage SVG Warper](https://warpimage.com/svg-warper) - Free browser-based SVG path warper and curved text generator with clean Bezier export.
 
 ## Testing
 
