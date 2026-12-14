@@ -68,6 +68,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 
 - [Access Monitor](https://accessmonitor.acessibilidade.gov.pt/)
 - [axe DevTools](https://www.deque.com/axe/devtools/)
+- [EAA WCAG Action](https://github.com/limbslayer5/eaa-wcag-action) :octocat: - Zero-dependency Node.js CLI and GitHub Action for checking static HTML builds or public URLs against 14 WCAG 2.2 AA and EU EAA rules with SARIF output.
 - [Jaws](https://www.freedomscientific.com/products/software/jaws/)
 - [NVDA](https://www.nvaccess.org/)
 - [Pa11y](https://pa11y.org/) :octocat:
