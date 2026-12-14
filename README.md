@@ -248,6 +248,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Optimizilla](https://imagecompressor.com/)
 - [Squoosh](https://squoosh.app/) :octocat:
 - [Tiny png](https://tinypng.com/)
+- [Offline GIF Editor](https://offlinegifeditor.com/) - 100% client-side browser GIF studio for frame-accurate cropping, Discord/Slack byte-budget compression, flood-fill background removal, and WebP/APNG/MP4 export without uploads.
 
 ## Names Generators
 
