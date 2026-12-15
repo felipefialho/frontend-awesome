@@ -336,6 +336,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 ## Testing
 
 - [agent-qa](https://github.com/vostride/agent-qa) - Natural-language web testing with advanced memidex memory and self-improvement.
+- [Akii: SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for finding broken links in Markdown, HTML, and live pages.
 - [Cypress](https://www.cypress.io/) :octocat:
 - [knobs](https://knobs.dev/) - Chrome extension and dev-only npm panel to test a page in dark mode, reduced motion, text size, locale, right-to-left, time zone and device sizes. :octocat:
 - [Playwright](https://playwright.dev/) :octocat:
