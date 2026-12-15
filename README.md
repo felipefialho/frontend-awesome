@@ -240,6 +240,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 
 ## Images Optimizers
 
+- [appstore-png-check](https://github.com/luengratanasang-lgtm/appstore-png-check) - Zero-dependency Node.js CLI to inspect PNG dimensions and strip alpha channels into opaque 24-bit RGB for store uploads. :octocat:
 - [Compress png](http://compresspng.com/)
 - [Compressor.io](https://compressor.io/)
 - [ImageOptim-CLI](https://github.com/JamieMason/ImageOptim-CLI) :octocat:
