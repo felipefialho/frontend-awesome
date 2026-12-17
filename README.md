@@ -71,6 +71,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Jaws](https://www.freedomscientific.com/products/software/jaws/)
 - [NVDA](https://www.nvaccess.org/)
 - [Pa11y](https://pa11y.org/) :octocat:
+- [SpokesX Caption & SRT/VTT Pacing Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) - Free browser-only HTML5 WebVTT and SRT subtitle readability, reading-speed (CPS), line-length (CPL) and mobile safe-zone checker.
 - [WAVE](https://wave.webaim.org/)
 - [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/)
 
