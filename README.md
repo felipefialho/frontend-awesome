@@ -89,6 +89,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 
 ## Cheatsheets
 
+- [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) - 176 web animation techniques, each with a live demo, a few plain settings and a ready prompt to paste into an AI assistant. :octocat:
 - [Bootstrap 5 Cheatsheet](https://bootstrap-cheatsheet.themeselection.com/)
 - [Emmet Cheat Sheet](https://docs.emmet.io/cheat-sheet/)
 - [HTML Reference](https://htmlreference.io/)
