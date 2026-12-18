@@ -246,6 +246,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [JPEGmini](https://www.jpegmini.com/)
 - [Kraken.io](https://kraken.io/web-interface)
 - [Optimizilla](https://imagecompressor.com/)
+- [SnapShrink](https://snapshrink-tools.pages.dev) - 204 free browser-only image tools to compress, convert (WebP, JPEG, PNG, AVIF, ICO), resize, crop, watermark and export 300 DPI passport and visa photos — all client-side, no upload or sign-up.
 - [Squoosh](https://squoosh.app/) :octocat:
 - [Tiny png](https://tinypng.com/)
 
