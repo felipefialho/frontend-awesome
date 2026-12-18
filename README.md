@@ -309,6 +309,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Moqups](https://moqups.com/)
 - [Penpot](https://penpot.app/) :octocat:
 - [QuirkTools Wires](https://quirktools.com/wires/)
+- [Silt](https://silt.app) - A design tool for React: your local coding agents work inside a visual canvas, edit real components from your codebase, and open a GitHub pull request with before and after images.
 - [Windframe](https://windframe.dev/)
 - [Wireframe.cc](https://wireframe.cc/)
 
