@@ -144,6 +144,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Bootstrap](https://getbootstrap.com/)
 - [Bulma](https://bulma.io/)
 - [Foundation for Emails](https://get.foundation/emails.html)
+- [Gelatin UI](https://gelatinui.com/)
 - [MJML - Email Framework](https://mjml.io/)
 - [Open Props](https://open-props.style/)
 - [Pico CSS](https://picocss.com/)
