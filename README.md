@@ -202,6 +202,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 
 ## Font-face Viewers
 
+- [Design Details](https://designdetails.io/typography) - See the type real websites use, then remix fonts, colors and scale.
 - [FontDrop!](https://fontdrop.info/)
 - [FontSee](https://fontsee.com/)
 - [Wakamai Fondue](https://wakamaifondue.com/)
