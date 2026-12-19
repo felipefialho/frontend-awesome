@@ -67,6 +67,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 ## Accessibility
 
 - [Access Monitor](https://accessmonitor.acessibilidade.gov.pt/)
+- [Accessibility Evidence Checklist](https://accessibility-evidence.netlify.app/) - Free web-accessibility checklist for recording checks, findings, fixes and retests.
 - [axe DevTools](https://www.deque.com/axe/devtools/)
 - [Jaws](https://www.freedomscientific.com/products/software/jaws/)
 - [NVDA](https://www.nvaccess.org/)
