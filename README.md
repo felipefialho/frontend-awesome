@@ -184,6 +184,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [APPLORE App Icon Generator](https://applore.app/app-icon-generator)
 - [Favic-o-matic](https://favicomatic.com/)
 - [Favicon & App Icon Generator](https://www.favicon-generator.org/)
+- [Findly.tools Favicon Generator](https://findly.tools/free-tools/favicon-generator)
 - [Real Favicon Generator](https://realfavicongenerator.net/)
 
 ## Feeds
