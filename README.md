@@ -247,7 +247,6 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Kraken.io](https://kraken.io/web-interface)
 - [Optimizilla](https://imagecompressor.com/)
 - [PaneTool](https://panetool.com) - Free, MIT open-source suite of 324 browser tools, including image compression and conversion, processed locally in the browser.
-
 - [Squoosh](https://squoosh.app/) :octocat:
 - [Tiny png](https://tinypng.com/)
 
