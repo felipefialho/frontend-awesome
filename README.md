@@ -156,6 +156,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 
 - [Blend](http://colinkeany.com/blend/)
 - [Clippy](https://bennettfeely.com/clippy/)
+- [CopySprig CSS Divider Generator](https://copysprig.com/css-dividers/)
 - [CSS Button Generator](http://css3buttongenerator.com/)
 - [CSS Gradient Editor](https://www.colorzilla.com/gradient-editor/)
 - [CSS Grid Generator](https://cssgrid-generator.netlify.app/)
