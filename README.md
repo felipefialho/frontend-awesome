@@ -248,6 +248,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Optimizilla](https://imagecompressor.com/)
 - [Squoosh](https://squoosh.app/) :octocat:
 - [Tiny png](https://tinypng.com/)
+- [XXF Image Compressor](https://xxf.app/tools/image-compressor/) - Compare compressed image sizes and export a batch of JPG, PNG or WebP assets as a ZIP.
 
 ## Names Generators
 
