@@ -149,6 +149,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Pico CSS](https://picocss.com/)
 - [Radix UI](https://www.radix-ui.com/)
 - [shadcn/ui](https://ui.shadcn.com/)
+- [Shadcnblocks](https://www.shadcnblocks.com) - Free and paid shadcn/ui blocks, components and templates for React and Tailwind CSS.
 - [Tailwind CSS](https://tailwindcss.com/)
 - [Web Awesome](https://webawesome.com/)
 
