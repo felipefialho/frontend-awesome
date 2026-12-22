@@ -146,6 +146,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Foundation for Emails](https://get.foundation/emails.html)
 - [MJML - Email Framework](https://mjml.io/)
 - [Open Props](https://open-props.style/)
+- [Overprint](https://github.com/vincentkoc/overprint)
 - [Pico CSS](https://picocss.com/)
 - [Radix UI](https://www.radix-ui.com/)
 - [shadcn/ui](https://ui.shadcn.com/)
