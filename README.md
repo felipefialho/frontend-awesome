@@ -373,6 +373,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Custom Elements](https://customelements.io/)
 - [Custom Elements Everywhere](https://custom-elements-everywhere.com/) :octocat:
 - [Lit](https://lit.dev/) :octocat:
+- [Oversia AI Notice](https://github.com/sentinel-governance/ai-notice) :octocat: - One-line "You're chatting with an AI" notice for chatbots.
 - [webcomponents.org](https://www.webcomponents.org/)
 
 ## Contributing
