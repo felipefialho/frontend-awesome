@@ -67,6 +67,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 ## Accessibility
 
 - [Access Monitor](https://accessmonitor.acessibilidade.gov.pt/)
+- [AuditSeal](https://auditseal.newideas.cc/tools/wcag-contrast-eaa-checker/) - Browser-local WCAG 2.2 contrast checker, same-hue hex fixer, and EU EAA/BFSG HTML pre-check with optional Chrome, Edge, and Firefox audit extensions.
 - [axe DevTools](https://www.deque.com/axe/devtools/)
 - [Jaws](https://www.freedomscientific.com/products/software/jaws/)
 - [NVDA](https://www.nvaccess.org/)
