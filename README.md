@@ -144,6 +144,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Bootstrap](https://getbootstrap.com/)
 - [Bulma](https://bulma.io/)
 - [Foundation for Emails](https://get.foundation/emails.html)
+- [heroui-editor](https://heroui-editor.tszones.com) - MIT-licensed rich text block editor for React built with HeroUI v3 components and Lexical.
 - [MJML - Email Framework](https://mjml.io/)
 - [Open Props](https://open-props.style/)
 - [Pico CSS](https://picocss.com/)
