@@ -227,6 +227,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [HTML Arrows](https://www.toptal.com/designers/htmlarrows/)
 - [Icon Moon](https://icomoon.io/)
 - [Iconify](https://icon-sets.iconify.design/) :octocat:
+- [jhuicon](https://icon.jhu.kr) - 10,000 free MIT SVG icons (20,000 line & filled) with Korean and English search, a public API and an MCP server. :octocat:
 - [Lucide](https://lucide.dev/) :octocat:
 - [Phosphor Icons](https://phosphoricons.com/) :octocat:
 
