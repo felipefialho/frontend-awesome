@@ -242,6 +242,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 
 - [Compress png](http://compresspng.com/)
 - [Compressor.io](https://compressor.io/)
+- [FreeCompressJPG](https://freecompressjpg.com) - Compress images to an exact file size in the browser, nothing is uploaded.
 - [ImageOptim-CLI](https://github.com/JamieMason/ImageOptim-CLI) :octocat:
 - [JPEGmini](https://www.jpegmini.com/)
 - [Kraken.io](https://kraken.io/web-interface)
