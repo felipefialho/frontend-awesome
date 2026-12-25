@@ -242,6 +242,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 
 - [Compress png](http://compresspng.com/)
 - [Compressor.io](https://compressor.io/)
+- [Image Format Converter](https://image-format-converter.com/png-to-webp/) - Convert a PNG or JPEG to WebP in the browser, with a quality slider and the file size before and after.
 - [ImageOptim-CLI](https://github.com/JamieMason/ImageOptim-CLI) :octocat:
 - [JPEGmini](https://www.jpegmini.com/)
 - [Kraken.io](https://kraken.io/web-interface)
