@@ -116,6 +116,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Coolors](https://coolors.co/)
 - [Name That Color](https://chir.ag/projects/name-that-color/)
 - [OKLCH Color Picker](https://oklch.com/)
+- [Pipette](https://kikuai.dev/pipette/photo/) - Pick HEX, RGB or HSL values from a local screenshot.
 - [Realtime Colors](https://www.realtimecolors.com/)
 
 ## Component Workshops
