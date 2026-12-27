@@ -291,6 +291,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 
 ## Performance Analysis
 
+- [AgencyX Page Size & Speed Checker](https://agencyx.dev/tools/page-speed-checker) - Page weight by file type, the 25 largest files, oversized images, render-blocking scripts, compression and caching.
 - [DebugBear Speed Test](https://www.debugbear.com/test/website-speed)
 - [GTMetrix](https://gtmetrix.com/)
 - [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview)
