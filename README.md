@@ -168,6 +168,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 
 ## Data Generators
 
+- [Código ao Ponto](https://codigoaoponto.com/ferramentas/gerador-de-pessoas) - Fictitious Brazilian people with CPF and address for testing forms. <span>&#x1f1e7;&#x1f1f7;</span>
 - [Faker](https://fakerjs.dev/) :octocat:
 - [Generate Data](https://generatedata.com/)
 - [Mockaroo](https://www.mockaroo.com/)
