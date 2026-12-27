@@ -28,6 +28,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Accessibility](#accessibility)
 - [API](#api)
 - [Cheatsheets](#cheatsheets)
+- [Client Feedback](#client-feedback)
 - [Code Hosting](#code-hosting)
 - [Code Quality](#code-quality)
 - [Colors](#colors)
@@ -93,6 +94,10 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Emmet Cheat Sheet](https://docs.emmet.io/cheat-sheet/)
 - [HTML Reference](https://htmlreference.io/)
 - [Vue Cheatsheet](https://vue-cheatsheet.themeselection.com/)
+
+## Client Feedback
+
+- [CapRounds](https://caprounds.com/) - Collect client comments on page elements, track revision rounds and record website approval.
 
 ## Code Hosting
 
