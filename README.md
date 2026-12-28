@@ -291,6 +291,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 
 ## Performance Analysis
 
+- [Beamfar TTFB Checker](https://beamfar.com/tools/ttfb-checker) - Measures how long a page's server takes to answer, split into DNS, connect, TLS and server wait. Free, no account.
 - [DebugBear Speed Test](https://www.debugbear.com/test/website-speed)
 - [GTMetrix](https://gtmetrix.com/)
 - [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview)
