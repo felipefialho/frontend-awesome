@@ -143,6 +143,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [AgnosticUI](https://www.agnosticui.com/)
 - [Bootstrap](https://getbootstrap.com/)
 - [Bulma](https://bulma.io/)
+- [Casulo](https://github.com/PDvSilva/casulo) - Free MIT UI components in plain HTML and React, with a local MCP server for coding agents.
 - [Foundation for Emails](https://get.foundation/emails.html)
 - [MJML - Email Framework](https://mjml.io/)
 - [Open Props](https://open-props.style/)
