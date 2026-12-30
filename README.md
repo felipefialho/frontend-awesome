@@ -218,6 +218,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Conventional Commits](https://www.conventionalcommits.org/)
 - [gitignore.io](https://www.toptal.com/developers/gitignore)
 - [Oh Shit, Git!?!](https://ohshitgit.com/)
+- [RepoQuest](https://github.com/metraflaxtech-png/repoquest) - Explores a code repository as a playable pixel-art world in the browser.
 
 ## Icons
 
