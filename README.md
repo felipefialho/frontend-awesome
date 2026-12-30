@@ -114,6 +114,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 ## Colors
 
 - [Coolors](https://coolors.co/)
+- [DrCodes Color Converter](https://drcodes.com/tools/color-converter) - Free browser-based converter for HEX, RGB, HSL and OKLCH colors, with WCAG AA and AAA contrast checks.
 - [Name That Color](https://chir.ag/projects/name-that-color/)
 - [OKLCH Color Picker](https://oklch.com/)
 - [Realtime Colors](https://www.realtimecolors.com/)
