@@ -295,6 +295,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [GTMetrix](https://gtmetrix.com/)
 - [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview)
 - [PageSpeed Insights](https://pagespeed.web.dev/)
+- [Verpeak AI Bots Checker](https://verpeak.com/tools/ai-bots-checker) - Free zero-signup checker testing 42 AI search and training crawlers plus /robots.txt, /llms.txt, and /pricing.md endpoints.
 - [Web Page Test](https://www.webpagetest.org/)
 - [Woorank](https://www.woorank.com/)
 
