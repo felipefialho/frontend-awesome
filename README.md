@@ -232,6 +232,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 
 ## Images Generators
 
+- [Base64Image](https://base64image.org) - Convert images to Base64 and back in the browser, with HTML and CSS output and no upload.
 - [ConvertICO](https://convertico.com/)
 - [DiceBear](https://www.dicebear.com/) :octocat:
 - [Fake images please?](https://fakeimg.pl/)
