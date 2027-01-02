@@ -54,6 +54,7 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [Packages](#packages)
 - [Performance Analysis](#performance-analysis)
 - [Prototypes Generators](#prototypes-generators)
+- [SDKs](#sdks)
 - [Share Utils](#share-utils)
 - [Sprites Generators](#sprites-generators)
 - [SVG](#svg)
@@ -311,6 +312,10 @@ Found something awesome? Read the [contribution guidelines](./contributing.md) a
 - [QuirkTools Wires](https://quirktools.com/wires/)
 - [Windframe](https://windframe.dev/)
 - [Wireframe.cc](https://wireframe.cc/)
+
+## SDKs
+
+- [Shelf Travel SDK](https://github.com/CYSCYS14/seoulshelf-mcp/tree/main/sdk) - Dependency-free ES module client for travel itinerary and cost data, with TypeScript declarations and a browser playground.
 
 ## Share Utils
 
